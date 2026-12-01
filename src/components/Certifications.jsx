@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
 import { certifications } from '../data/certifications.js';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 function Certifications() {
   const [openIndex, setOpenIndex] = useState(null);
 
@@ -50,7 +52,7 @@ function Certifications() {
                 onClick={() => openModal(index)}
                 aria-label={`View ${cert.title} certificate`}
               >
-                <img className="cert-thumb" src={cert.image} alt="" loading="lazy" />
+                <img className="cert-thumb" src={`${BASE_URL}${cert.image}`} alt="" loading="lazy" />
                 <span className="cert-info">
                   <strong>{cert.title}</strong>
                   <small>{cert.issuer}</small>
@@ -82,7 +84,7 @@ function Certifications() {
 
             <div className="modal-body">
               <div className="modal-image-container">
-                <img src={current.image} alt={`${current.title} certificate`} className="modal-image" />
+                <img src={`${BASE_URL}${current.image}`} alt={`${current.title} certificate`} className="modal-image" />
               </div>
               <div className="modal-meta">
                 <div className="modal-meta-item">
