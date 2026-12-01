@@ -5,8 +5,6 @@ export const certifications = [
     image: '/certificates/aws_cloud_practitioner.jpg',
     issuer: 'Amazon Web Services',
     date: '2024',
-    credentialId: 'AWS-CP-123456',
-    verificationUrl: 'https://www.credly.com/badges/aws-cloud-practitioner',
   },
   {
     id: 'aws-observability',
@@ -14,8 +12,6 @@ export const certifications = [
     image: '/certificates/aws_observability.jpg',
     issuer: 'Amazon Web Services',
     date: '2024',
-    credentialId: 'AWS-OBS-123456',
-    verificationUrl: 'https://www.credly.com/badges/aws-observability',
   },
   {
     id: 'aws-ec2',
@@ -23,8 +19,6 @@ export const certifications = [
     image: '/certificates/aws_ec2.jpg',
     issuer: 'Amazon Web Services',
     date: '2024',
-    credentialId: 'AWS-EC2-123456',
-    verificationUrl: 'https://www.credly.com/badges/aws-ec2-rightsizing',
   },
   {
     id: 'aws-cloudwatch',
@@ -32,8 +26,6 @@ export const certifications = [
     image: '/certificates/aws_cloudwatch.jpg',
     issuer: 'Amazon Web Services',
     date: '2024',
-    credentialId: 'AWS-CW-123456',
-    verificationUrl: 'https://www.credly.com/badges/aws-cloudwatch',
   },
   {
     id: 'aws-security-fundamentals',
@@ -41,8 +33,6 @@ export const certifications = [
     image: '/certificates/aws_security_fundamentals.jpg',
     issuer: 'Amazon Web Services',
     date: '2024',
-    credentialId: 'AWS-SEC-FUND-123456',
-    verificationUrl: 'https://www.credly.com/badges/aws-security-fundamentals',
   },
   {
     id: 'aws-security',
@@ -50,8 +40,6 @@ export const certifications = [
     image: '/certificates/aws_security.jpg',
     issuer: 'Amazon Web Services',
     date: '2024',
-    credentialId: 'AWS-SEC-123456',
-    verificationUrl: 'https://www.credly.com/badges/aws-security',
   },
   {
     id: 'security-governance',
@@ -59,7 +47,12 @@ export const certifications = [
     image: '/certificates/security_governance_page.jpg',
     issuer: 'AWS / Cloud Security Alliance',
     date: '2024',
-    credentialId: 'SEC-GOV-123456',
-    verificationUrl: 'https://www.credly.com/badges/security-governance',
+  },
+  {
+    id: 'cloud-computing',
+    title: 'Cloud Computing',
+    image: '/certificates/Cloud Computing_page-0001.jpg',
+    issuer: 'Cloud Computing',
+    date: '2024',
   },
 ];

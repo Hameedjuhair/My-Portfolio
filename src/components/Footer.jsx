@@ -1,4 +1,4 @@
-const Footer = () => {
+function Footer() {
   const year = new Date().getFullYear();
 
   return (
@@ -6,6 +6,6 @@ const Footer = () => {
       <p>© {year} Hameed Juhair. All rights reserved.</p>
     </footer>
   );
-};
+}
 
 export default Footer;
